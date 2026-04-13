@@ -1,0 +1,25 @@
+[
+  {
+    "name": "Aditi Rao",
+    "email": "client@freelancehub.dev",
+    "role": "client",
+    "company": "Nova Commerce",
+    "title": "Founder",
+    "bio": "Building an ecommerce analytics stack.",
+    "profileCompleteness": 86
+  },
+  {
+    "name": "Rahul Menon",
+    "email": "freelancer@freelancehub.dev",
+    "role": "freelancer",
+    "title": "Full Stack Developer",
+    "bio": "Freelancer focused on React, Node.js and ML integrations.",
+    "hourlyRate": 2200,
+    "skills": [
+      { "name": "React", "level": "advanced" },
+      { "name": "Node.js", "level": "advanced" },
+      { "name": "MongoDB", "level": "advanced" }
+    ]
+  }
+]
+

@@ -1,0 +1,25 @@
+[
+  {
+    "title": "Build AI-driven applicant dashboard",
+    "description": "Need a production-ready dashboard with React, Node.js, MongoDB and AI powered recommendations for internal recruiters.",
+    "budgetMin": 45000,
+    "budgetMax": 90000,
+    "duration": "6 weeks",
+    "category": "Web Development",
+    "experienceLevel": "expert",
+    "location": "Remote",
+    "skillsRequired": ["React", "Node.js", "MongoDB", "NLP"]
+  },
+  {
+    "title": "Razorpay escrow flow for marketplace",
+    "description": "Looking for a backend engineer to wire secure payments, order verification, payout handling and dashboard reporting for a service marketplace.",
+    "budgetMin": 30000,
+    "budgetMax": 65000,
+    "duration": "4 weeks",
+    "category": "Backend",
+    "experienceLevel": "intermediate",
+    "location": "Hybrid",
+    "skillsRequired": ["Express", "Razorpay", "APIs", "Security"]
+  }
+]
+

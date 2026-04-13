@@ -1,0 +1,11 @@
+[
+  {
+    "resume_text": "Full stack developer with 5 years of experience in React, Node.js, Express, MongoDB, Python, Flask and NLP.",
+    "target_skills": ["React", "Node.js", "MongoDB", "Python"]
+  },
+  {
+    "resume_text": "Payment systems engineer with expertise in Razorpay integrations, API security, JavaScript and TypeScript.",
+    "target_skills": ["Razorpay", "Security", "Node.js"]
+  }
+]
+
